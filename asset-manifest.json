@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/nokhabads/static/css/main.d04c8e7a.css",
+    "main.js": "/nokhabads/static/js/main.2566857c.js",
+    "static/media/LLM&chips.png": "/nokhabads/static/media/LLM&chips.1bcf52b8e15523505e88.png",
+    "static/media/Ch.jpg": "/nokhabads/static/media/Ch.d2fdfe848a886d73080f.jpg",
+    "static/media/SC.jpg": "/nokhabads/static/media/SC.8c9bf5eebe85fb8adb4d.jpg",
+    "static/media/ADS-removebg-preview.png": "/nokhabads/static/media/ADS-removebg-preview.f901ae571b2885da33b3.png",
+    "static/media/SDU-removebg-preview.png": "/nokhabads/static/media/SDU-removebg-preview.c839115916c68b9aff38.png",
+    "static/media/Muhammad.jpg": "/nokhabads/static/media/Muhammad.eb11ce6ae73223499214.jpg",
+    "index.html": "/nokhabads/index.html",
+    "main.d04c8e7a.css.map": "/nokhabads/static/css/main.d04c8e7a.css.map",
+    "main.2566857c.js.map": "/nokhabads/static/js/main.2566857c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d04c8e7a.css",
+    "static/js/main.2566857c.js"
+  ]
+}
